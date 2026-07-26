@@ -6,6 +6,10 @@ The project marked an important milestone in my development as I transitioned fr
 
 The application has been preserved in its original form to document my growth as a software developer.
 
+## Live Demo
+
+👉 **[View the Live Demo](https://graceelliott8374-tech.github.io/pomodoro-clock/)**
+
 ## Technologies Used
 
 - React
