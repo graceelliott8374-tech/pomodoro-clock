@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/pomodoro-clock/static/css/main.56e422bd.css",
+    "main.js": "/pomodoro-clock/static/js/main.521bc3b5.js",
+    "static/js/453.591a3e88.chunk.js": "/pomodoro-clock/static/js/453.591a3e88.chunk.js",
+    "static/media/tech.jpg": "/pomodoro-clock/static/media/tech.05fb7dbd1fec69168ef7.jpg",
+    "static/media/jewelry1.jpg": "/pomodoro-clock/static/media/jewelry1.cf97faac6fda8837021e.jpg",
+    "static/media/alarm_sound.mp3": "/pomodoro-clock/static/media/alarm_sound.e79e0abb7c74667ec9d7.mp3",
+    "static/media/coffee.jpg": "/pomodoro-clock/static/media/coffee.4d9705fe0d1d6304177d.jpg",
+    "index.html": "/pomodoro-clock/index.html",
+    "main.56e422bd.css.map": "/pomodoro-clock/static/css/main.56e422bd.css.map",
+    "main.521bc3b5.js.map": "/pomodoro-clock/static/js/main.521bc3b5.js.map",
+    "453.591a3e88.chunk.js.map": "/pomodoro-clock/static/js/453.591a3e88.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.56e422bd.css",
+    "static/js/main.521bc3b5.js"
+  ]
+}
