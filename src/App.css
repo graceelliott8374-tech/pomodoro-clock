@@ -24,6 +24,7 @@ background-color:lemonchiffon;
 .session_container{
   background-image: url("./media/tech.jpg");
   background-size: cover;
+  background-position: center;
   background-repeat: no-repeat;
   width: 48%;
   height: 250px;
@@ -36,6 +37,8 @@ background-color:lemonchiffon;
 .break_container{
   background-image: url("./media/coffee.jpg");
   background-repeat: no-repeat;
+  background-size: cover;
+background-position: center;
   width: 48%;
   height: 250px;
   text-align: center;
